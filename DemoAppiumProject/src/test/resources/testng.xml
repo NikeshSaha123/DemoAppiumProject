@@ -1,0 +1,12 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="AppiumAllureSuite" verbose="1">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+
+    <test name="MobileTests">
+        <classes>
+            <class name="nikesh_automation_mobile.AppiumBasics"/>
+        </classes>
+    </test>
+</suite>
